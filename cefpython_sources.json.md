@@ -1,5 +1,5 @@
 ## General
-The file `cefbrowser/lib/cefpython_sources.json` describes where to load precompiled cefpython from.
+The file [`cefbrowser/lib/cefpython_sources.json`](../cefbrowser/lib/cefpython_sources.json) describes where to load precompiled cefpython from.
 
 ## Format
 It is a dictionary with keys `<os><bit>.py<python-version>`, so e.g. for Python 2.7 on Linux 64bit: `linux64.py2`.
